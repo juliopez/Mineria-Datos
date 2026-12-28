@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 01. Introducción y motivación
+layout: apunte
+title: "01. Introducción y motivación"
+numero: "01"
+titulo: "Minería de Datos – 01. Introducción y motivación"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

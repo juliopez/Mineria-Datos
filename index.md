@@ -1,97 +1,19 @@
-# Minería de Datos  
-### Apuntes de clase y serie de videos introductorios
-
-Bienvenido(a).  
-Este sitio reúne **apuntes de clase en formato Markdown** y **recursos de apoyo** asociados a una **serie de videos introductorios sobre Minería de Datos**.
-
-El proyecto está orientado a quienes buscan **comprender los fundamentos conceptuales** de la Minería de Datos, el Machine Learning y el Deep Learning, sin asumir conocimientos avanzados previos.
-
 ---
-
-## 🎯 ¿Cuál es el propósito?
-
-La Minería de Datos se ha convertido en una competencia clave en múltiples ámbitos: educación, industria, investigación y toma de decisiones basada en datos.
-
-Este proyecto tiene como objetivos:
-
-- Ofrecer una **introducción clara y estructurada** a la Minería de Datos  
-- Acompañar los contenidos con **videos explicativos breves**  
-- Proporcionar **apuntes escritos** que permitan profundizar los conceptos  
-- Facilitar el estudio autónomo y la reutilización educativa del material  
-
+layout: home
+title: Aprende minería de datos a tu ritmo
 ---
-
-## 📚 Apuntes
-
-Los apuntes constituyen el **núcleo del proyecto**.  
-Están escritos en **Markdown**, lo que permite:
-
-- Lectura directa en GitHub  
-- Uso en editores como Obsidian, VS Code o Jupyter  
-- Reutilización con fines docentes  
-
-Los contenidos abordan progresivamente temas como:
-
-- Introducción a la Minería de Datos y proceso KDD  
-- Visualización y tipos de datos  
-- Preprocesamiento y calidad de datos  
-- Métodos de clasificación y evaluación  
-- Descenso de gradiente  
-- Redes neuronales y fundamentos de Deep Learning  
-
-## 📘 Apuntes de la serie
-
-- [01. Introducción y motivación](apuntes/01%20Introducción%20y%20motivación.html)
-- [02. Visualización y tipos de datos](apuntes/02%20Visualización%20y%20tipos%20de%20datos.html)
-- [03. Preprocesamiento y calidad de datos](apuntes/03%20Preprocesamiento%20y%20calidad%20de%20datos.html)
-- [04. Datos faltantes y valores atípicos](apuntes/04%20Datos%20faltantes%20y%20valores%20atípicos.html)
-- [05. Normalización vs estandarización](apuntes/05%20Normalización%20vs%20estandarización.html)
-- [06. Métodos de clasificación](apuntes/06%20Métodos%20de%20clasificación.html)
-- [07. Evaluación de modelos](apuntes/07%20Evaluación%20de%20modelos.html)
-- [08. Descenso de gradiente](apuntes/08%20Descenso%20de%20gradiente.html)
-- [09. Redes neuronales: ideas fundamentales](apuntes/09%20Redes%20neuronales%20ideas%20fundamentales.html)
-- [10. Deep Learning: CNN y Transformers](apuntes/10%20Deep%20Learning%20CNN%20y%20Transformers.html)
-- [11. Pipelines en Minería de Datos y Deep Learning](apuntes/11%20Pipelines%20en%20Minería%20de%20Datos%20y%20Deep%20Learning.html)
-- [12. Arquitecturas de Deep Learning](apuntes/12%20Arquitecturas%20Deep%20Learning.html)
-
----
-
-## 🎥 Serie de videos
-
-Los videos asociados a este proyecto tienen un enfoque **introductorio y pedagógico**.  
-Su objetivo es **explicar y contextualizar** los contenidos de los apuntes, no reemplazarlos.
-
-👉 **Lista de reproducción en YouTube:**  
-[*(Ver Lista de Reproducción)*](https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8)
-
-> Nota: los videos están pensados como una puerta de entrada.  
-> La profundidad conceptual se encuentra en los apuntes escritos.
-
----
-
-## 👥 ¿A quién está dirigido?
-
-- Estudiantes universitarios  
-- Docentes del área de datos o informática  
-- Profesionales que desean una base conceptual  
-- Personas interesadas en comprender cómo funcionan los sistemas basados en datos  
-
-No se requiere experiencia avanzada en programación o matemáticas.
-
----
-
-## ✍️ Autor
-
-**Julio López Núñez**  
-Doctor en Política y Gestión Educacional  
-Ingeniero en Computación e Informática  
-
-- GitHub: https://github.com/juliopez  
-- Google Scholar: https://scholar.google.com/citations?user=KFblu1EAAAAJ&hl=es  
-
----
-
-## 📄 Licencia
-
-El material de este proyecto se distribuye bajo una licencia **Creative Commons Attribution 4.0 (CC BY 4.0)**, lo que permite su uso, adaptación y redistribución con fines educativos, citando la autoría.
-
+<section class="hero"><div><span class="eyebrow">APRENDIZAJE ABIERTO · EN ESPAÑOL</span><h1>Encuentra historias<br>en los <em>datos.</em></h1><p>Aprende a explorar, preparar e interpretar datos, desde las primeras preguntas hasta el aprendizaje profundo. Empieza por lo que te interese.</p><div class="actions"><a class="button primary" href="#ruta">Seguir la ruta sugerida ↓</a><a class="button secondary" href="#temas">Explorar por tema →</a></div><p class="hero-meta">12 apuntes · 4 prácticas reproducibles · 3 conjuntos de datos</p></div>
+<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 420 300" role="presentation"><defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1b3e4b" stroke-width="1"/></pattern></defs><rect width="420" height="300" rx="18" fill="url(#grid)"/><g stroke="#5fd7bb" stroke-width="1.3" opacity=".5"><path d="M42 230 85 177 150 197 201 112 252 147 305 53 374 85"/><path d="M42 230 150 197 252 147 374 85" stroke-dasharray="5 6"/><path d="M85 177 201 112 305 53"/></g><g fill="#beece0"><circle cx="42" cy="230" r="5"/><circle cx="85" cy="177" r="7"/><circle cx="150" cy="197" r="6"/><circle cx="201" cy="112" r="9"/><circle cx="252" cy="147" r="5"/><circle cx="305" cy="53" r="7"/><circle cx="374" cy="85" r="9"/></g><g fill="#65d1e1" opacity=".8"><circle cx="55" cy="200" r="3"/><circle cx="103" cy="225" r="5"/><circle cx="116" cy="136" r="4"/><circle cx="184" cy="155" r="4"/><circle cx="226" cy="72" r="4"/><circle cx="278" cy="110" r="4"/><circle cx="339" cy="116" r="6"/><circle cx="358" cy="46" r="4"/></g><path d="M35 252Q170 213 385 38" stroke="#ffa76d" stroke-width="2" fill="none"/><rect x="27" y="15" width="105" height="30" rx="5" fill="#0d2530"/><text x="39" y="35" fill="#a0bfc7" font-size="11">DATOS → PATRONES</text></svg></div></section>
+<section class="section" id="temas"><div class="section-head"><span class="eyebrow">ELIGE POR DÓNDE EMPEZAR</span><h2>Explorar por tema</h2><p>No necesitas completar un curso entero. Cada práctica y lectura es un recurso independiente.</p></div>
+<div class="topic-grid">
+<a class="topic" href="#bloque1"><span class="topic-num">01–04</span><h3>Entender y preparar</h3><p>Tipos de datos, calidad, exploración y limpieza.</p><span class="topic-link">Ver lecturas →</span></a>
+<a class="topic" href="#bloque2"><span class="topic-num">05–08</span><h3>Aprender de los datos</h3><p>Escalas, clasificación, evaluación y optimización.</p><span class="topic-link">Ver lecturas →</span></a>
+<a class="topic" href="#bloque3"><span class="topic-num">09–12</span><h3>Redes y flujos de trabajo</h3><p>Redes neuronales, arquitecturas y pipelines.</p><span class="topic-link">Ver lecturas →</span></a>
+<a class="topic emphasis" href="{{ '/datasets/' | relative_url }}"><span class="topic-num">CASOS</span><h3>Empezar con datos de práctica</h3><p>Explora los conjuntos educativos de retail y deserción.</p><span class="topic-link">Ver catálogo →</span></a>
+</div></section>
+<section class="section" id="ruta"><div class="section-head"><span class="eyebrow">12 LECTURAS</span><h2>Ruta sugerida</h2><p>Una progresión de fundamentos a modelos profundos. Puedes entrar en cualquier punto.</p></div>
+{% for a in site.data.apuntes %}{% if a.numero == '01' %}<h3 class="group-title" id="bloque1">01–04 · Entender y preparar</h3><div class="resource-grid">{% elsif a.numero == '05' %}</div><h3 class="group-title" id="bloque2">05–08 · Aprender de los datos</h3><div class="resource-grid">{% elsif a.numero == '09' %}</div><h3 class="group-title" id="bloque3">09–12 · Redes y flujos de trabajo</h3><div class="resource-grid">{% endif %}
+<article class="resource"><span class="number">{{ a.numero }}</span><h4><a href="{{ a.url | relative_url }}">{{ a.titulo }}</a></h4><p>{{ a.descripcion }}</p><div class="resource-links"><a href="{{ a.url | relative_url }}">Leer apunte →</a>{% for id in a.practicas %}{% assign p = site.data.practicas | where: 'id', id | first %}<a href="{{ '/notebooks/' | relative_url }}#{{ id }}">{{ p.titulo }} ↗</a>{% endfor %}</div></article>{% endfor %}</div>
+</section>
+<section class="feature"><div><span class="eyebrow">DE LA TEORÍA A LA PRÁCTICA</span><h2>¿Qué cambia cuando limpiamos datos?</h2><p>Lee sobre faltantes y atípicos, abre el notebook de retail y compara los indicadores antes y después. Conserva los datos originales y justifica las decisiones.</p><div class="actions"><a class="button primary" href="{{ '/notebooks/#limpieza-retail' | relative_url }}">Comenzar práctica →</a><a class="button secondary" href="{{ '/datasets/#retail-reducido' | relative_url }}">Ver datos y diccionario</a></div></div><div class="feature-art" aria-hidden="true"><span>ANTES</span><div class="bars"><i></i><i></i><i></i><i></i></div><span>DESPUÉS</span><div class="bars clean"><i></i><i></i><i></i><i></i></div><small>Ilustración del proceso, no resultados reales.</small></div></section>
+<section class="section"><div class="section-head"><span class="eyebrow">RECURSOS COMPLEMENTARIOS</span><h2>Practica, mira y conecta</h2></div><div class="topic-grid three"><a class="topic" href="{{ '/notebooks/' | relative_url }}"><h3>Prácticas en Colab</h3><p>Cuatro notebooks con preguntas, datos y resultados interpretables.</p><span class="topic-link">Abrir prácticas →</span></a><a class="topic" href="{{ '/Sesiones/Sesion_1/' | relative_url }}"><h3>Un caso para empezar</h3><p>BI, analítica y minería de datos ante la caída de ventas de un supermercado.</p><span class="topic-link">Explorar el caso →</span></a><a class="topic" href="https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8"><h3>Serie de videos</h3><p>Introducciones visuales como complemento a las lecturas y prácticas.</p><span class="topic-link">Ver en YouTube ↗</span></a></div></section>

@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<div class="breadcrumb"><a href="{{ '/' | relative_url }}">Inicio</a> / <a href="{{ '/#ruta' | relative_url }}">Apuntes</a> / {{ page.numero }}</div>
+<div class="reading-grid"><aside class="reading-nav"><h2>Ruta sugerida</h2><ol>{% for a in site.data.apuntes %}<li><a {% if a.numero == page.numero %}aria-current="page"{% endif %} href="{{ a.url | relative_url }}">{{ a.numero }} · {{ a.titulo }}</a></li>{% endfor %}</ol></aside><article class="reading"><span class="eyebrow">APUNTE {{ page.numero }} / 12</span><h1>{{ page.title }}</h1>
+{{ content }}
+<section class="related"><h2>Continúa explorando</h2>{% assign current = site.data.apuntes | where: 'numero', page.numero | first %}{% for id in current.practicas %}{% assign p = site.data.practicas | where: 'id', id | first %}<p><a class="button secondary" href="{{ '/notebooks/' | relative_url }}#{{ p.id }}">{{ p.titulo }} →</a></p>{% endfor %}
+<p><a href="https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8">Ver serie de videos ↗</a> · <a href="{{ '/#ruta' | relative_url }}">Volver al índice</a></p>
+{% assign idx = page.numero | plus: 0 %}{% if idx < 12 %}{% assign next = site.data.apuntes[idx] %}<a class="button primary" href="{{ next.url | relative_url }}">Siguiente: {{ next.titulo }} →</a>{% endif %}</section></article></div>

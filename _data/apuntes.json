@@ -1,0 +1,99 @@
+[
+  {
+    "numero": "01",
+    "titulo": "Introducción y motivación",
+    "descripcion": "Descubre qué es la minería de datos y cómo se convierte información en conocimiento.",
+    "url": "/apuntes/01%20Introducci%C3%B3n%20y%20motivaci%C3%B3n.html",
+    "practicas": [
+      "perfil-retail"
+    ]
+  },
+  {
+    "numero": "02",
+    "titulo": "Visualización y tipos de datos",
+    "descripcion": "Aprende a explorar distribuciones y reconocer distintos tipos de variables.",
+    "url": "/apuntes/02%20Visualizaci%C3%B3n%20y%20tipos%20de%20datos.html",
+    "practicas": [
+      "eda-desercion",
+      "eda-retail",
+      "perfil-retail"
+    ]
+  },
+  {
+    "numero": "03",
+    "titulo": "Preprocesamiento y calidad de datos",
+    "descripcion": "Reconoce ruido, inconsistencias, valores atípicos y técnicas para preparar información.",
+    "url": "/apuntes/03%20Preprocesamiento%20y%20calidad%20de%20datos.html",
+    "practicas": [
+      "eda-desercion",
+      "eda-retail",
+      "limpieza-retail",
+      "perfil-retail"
+    ]
+  },
+  {
+    "numero": "04",
+    "titulo": "Datos faltantes y valores atípicos",
+    "descripcion": "Decide qué hacer con valores ausentes o extremos sin perder información útil.",
+    "url": "/apuntes/04%20Datos%20faltantes%20y%20valores%20at%C3%ADpicos.html",
+    "practicas": [
+      "limpieza-retail"
+    ]
+  },
+  {
+    "numero": "05",
+    "titulo": "Normalización vs. estandarización",
+    "descripcion": "Compara dos estrategias para llevar variables a escalas comparables.",
+    "url": "/apuntes/05%20Normalizaci%C3%B3n%20vs%20estandarizaci%C3%B3n.html",
+    "practicas": []
+  },
+  {
+    "numero": "06",
+    "titulo": "Métodos de clasificación",
+    "descripcion": "Comprende cómo un clasificador aprende reglas y distingue categorías.",
+    "url": "/apuntes/06%20M%C3%A9todos%20de%20clasificaci%C3%B3n.html",
+    "practicas": []
+  },
+  {
+    "numero": "07",
+    "titulo": "Evaluación de modelos",
+    "descripcion": "Interpreta el desempeño de un modelo y sus errores.",
+    "url": "/apuntes/07%20Evaluaci%C3%B3n%20de%20modelos.html",
+    "practicas": []
+  },
+  {
+    "numero": "08",
+    "titulo": "Descenso de gradiente",
+    "descripcion": "Explora cómo se optimizan los parámetros de un modelo.",
+    "url": "/apuntes/08%20Descenso%20de%20gradiente.html",
+    "practicas": []
+  },
+  {
+    "numero": "09",
+    "titulo": "Redes neuronales: ideas fundamentales",
+    "descripcion": "Comprende neuronas, capas, activaciones y retropropagación.",
+    "url": "/apuntes/09%20Redes%20neuronales%20ideas%20fundamentales.html",
+    "practicas": []
+  },
+  {
+    "numero": "10",
+    "titulo": "Deep Learning: CNN y Transformers",
+    "descripcion": "Distingue representaciones e ideas fundamentales de las CNN y los Transformers.",
+    "url": "/apuntes/10%20Deep%20Learning%20CNN%20y%20Transformers.html",
+    "practicas": []
+  },
+  {
+    "numero": "11",
+    "titulo": "Pipelines en Minería de Datos y Deep Learning",
+    "descripcion": "Organiza un proceso completo de descubrimiento, transformación y modelamiento.",
+    "url": "/apuntes/11%20Pipelines%20en%20Miner%C3%ADa%20de%20Datos%20y%20Deep%20Learning.html",
+    "practicas": []
+  },
+  {
+    "numero": "12",
+    "titulo": "Arquitecturas de Deep Learning",
+    "descripcion": "Reconoce arquitecturas, optimización y regularización de redes profundas.",
+    "url": "/apuntes/12%20Arquitecturas%20Deep%20Learning.html",
+    "practicas": []
+  }
+]

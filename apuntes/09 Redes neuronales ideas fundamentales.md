@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 07. Redes neuronales ideas fundamentales
+layout: apunte
+title: "09. Redes neuronales: ideas fundamentales"
+numero: "09"
+titulo: "Minería de Datos – 09. Redes neuronales: ideas fundamentales"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

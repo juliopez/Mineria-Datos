@@ -1,83 +1,45 @@
-# Notebooks del curso
+# Prácticas de Minería de Datos
 
-Este directorio contiene los notebooks utilizados en las actividades prácticas del curso.
+[Abrir catálogo en el portal](https://juliopez.github.io/Mineria-Datos/notebooks/)
 
-Cada notebook está diseñado para ser trabajado en **Google Colab**, permitiendo ejecutar código en Python sin necesidad de instalación local.
+Cada notebook es una actividad autónoma: abre Colab, guarda una copia y ejecuta las celdas en orden.
 
----
+## Explorar factores asociados a la deserción estudiantil
 
-## Organización por semanas
+¿Qué patrones de asistencia, rendimiento y estado final aparecen en un conjunto de datos educativo?
 
-### Semana 2 – Actividad Formativa
-#### Análisis exploratorio de datos (EDA)
-**Dataset:** `desercion_estudiantes.csv`  
+**Resultado:** Exploración de variables, calidad y patrones de deserción.
 
-**Objetivo:** Actividad centrada en la exploración de un dataset de deserción estudiantil, considerando:
-- Identificación de variables
-- Tipos de datos
-- Estructura del dataset
-- Problemas de calidad de datos
+- [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/actividad_semana2_eda_desercion.ipynb)
+- [Notebook en GitHub](actividad_semana2_eda_desercion.ipynb)
+- [CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv) · [Diccionario](../datasets/data_dictionary_desercion.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_desercion.csv)
 
-**Descarga Dataset:** https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv
+## Explorar un conjunto de datos de retail
 
-**Abrir en Google Colab:**  
-https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/actividad_semana2_eda_desercion.ipynb
+¿Qué revela una inspección inicial de las compras y sus variables?
 
-### Semana 2 – Ejercicio
-#### Análisis exploratorio de datos (EDA)  
-**Dataset:** `clientes_retail_video_limpieza.csv`
+**Resultado:** Distribuciones, tipos y primeras relaciones sin modificar los datos.
 
-**Objetivo:** Comprender el dataset, identificar tipos de variables y detectar patrones iniciales sin intervenir los datos.
+- [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana2_EDA.ipynb)
+- [Notebook en GitHub](notebook_semana2_EDA.ipynb)
+- [CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_video_limpieza.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
 
-**Descarga Dataset:** https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_video_limpieza.csv
+## Limpiar datos de retail y comprobar el resultado
 
-**Abrir en Google Colab:**  
-https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana2_EDA.ipynb
+¿Cómo cambian los datos al resolver faltantes, duplicados y categorías inconsistentes?
 
-### Semana 3 - Proyecto Integrador- Avance 1
-**Dataset:** `Clientes Retail Omnicanal.csv`
+**Resultado:** Comparación verificable antes y después de la limpieza.
 
-**Objetivo:** Actividad centrada en el desarrollo inicial del poryecto integrador del curso.
+- [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana3_limpieza_datos.ipynb)
+- [Notebook en GitHub](notebook_semana3_limpieza_datos.ipynb)
+- [CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_video_limpieza.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
 
-**Descarga Dataset:**
-https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv
+## Construir un diagnóstico de clientes omnicanal
 
-**Abrir en Google Colab:**
-https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/Proyecto_Integrador-Avance_1.ipynb
+¿Qué problemas y patrones conviene detectar antes de analizar un conjunto completo de clientes?
 
-### Semana 3 – Ejercicio
-#### Limpieza de datos
-**Dataset:** `clientes_retail_video_limpieza.csv` 
+**Resultado:** Diagnóstico reproducible del conjunto completo y decisiones fundamentadas.
 
-**Objetivo:** demostrar un procedimiento breve para identificar y tratar problemas básicos de calidad de datos: valores nulos, duplicados, inconsistencias y valores fuera de rango.
-
-**Descarga Dataset:** https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_video_limpieza.csv
-
-**Abrir en Google Colab:**  
-https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana3_limpieza_datos.ipynb
-
----
-
-## Instrucciones generales
-
-1. Abrir el notebook en Google Colab.
-2. Seleccionar **Archivo → Guardar una copia en Drive**.
-3. Trabajar sobre la copia personal.
-4. Ejecutar las celdas de forma secuencial.
-5. Completar las actividades solicitadas.
-
----
-
-## Recomendaciones
-
-- Leer cuidadosamente el contexto del problema antes de ejecutar código.
-- Interpretar los resultados, no solo generarlos.
-- Relacionar los hallazgos con el problema de negocio.
-
----
-
-## Próximas actividades
-
-Este directorio se irá actualizando con nuevos notebooks correspondientes a las siguientes semanas del curso.
-
----
+- [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/Proyecto_Integrador-Avance_1.ipynb)
+- [Notebook en GitHub](Proyecto_Integrador-Avance_1.ipynb)
+- [CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)

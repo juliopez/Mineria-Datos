@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 07. Descenso de gradiente
+layout: apunte
+title: "08. Descenso de gradiente"
+numero: "08"
+titulo: "Minería de Datos – 08. Descenso de gradiente"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios
