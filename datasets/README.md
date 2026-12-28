@@ -1,8 +1,10 @@
 # Catálogo de datos
 
-[Consultar en el portal](https://juliopez.github.io/Mineria-Datos/datasets/)
+[Volver al repositorio](../README.md) · [Consultar en el portal](https://juliopez.github.io/Mineria-Datos/datasets/)
 
-Conjuntos educativos para exploración y limpieza. Se mantienen los CSV originales y sus URL.
+Conjuntos educativos para exploración, diagnóstico y limpieza. Cada caso incluye sus archivos originales, documentación de variables y prácticas asociadas. Los CSV y sus URL se mantienen estables.
+
+Antes de trabajar con los datos, consulta los tipos y rangos orientativos del diccionario correspondiente. Realiza las transformaciones sobre una copia, sin sobrescribir el archivo original.
 
 ## Deserción estudiantil
 
@@ -27,3 +29,5 @@ Conjuntos educativos para exploración y limpieza. Se mantienen los CSV original
 - [Descargar CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_video_limpieza.csv)
 - [Diccionario web](data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
 - Prácticas: [Explorar un conjunto de datos de retail](https://juliopez.github.io/Mineria-Datos/notebooks/#eda-retail) · [Limpiar datos de retail y comprobar el resultado](https://juliopez.github.io/Mineria-Datos/notebooks/#limpieza-retail)
+
+[Apuntes](../apuntes/README.md) · [Recursos complementarios](../Sesiones/README.md) · [Licencia CC BY 4.0](../LICENSE)

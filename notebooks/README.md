@@ -1,8 +1,8 @@
 # Prácticas de Minería de Datos
 
-[Abrir catálogo en el portal](https://juliopez.github.io/Mineria-Datos/notebooks/)
+[Volver al repositorio](../README.md) · [Abrir catálogo en el portal](https://juliopez.github.io/Mineria-Datos/notebooks/)
 
-Cada notebook es una actividad autónoma: abre Colab, guarda una copia y ejecuta las celdas en orden.
+Cada notebook es una práctica autónoma en Python. Abre Google Colab, guarda una copia y ejecuta las celdas en orden. Los datos se cargan automáticamente desde GitHub; no se requiere ejecutar un notebook anterior. Consulta los resultados y sus límites de interpretación.
 
 ## Explorar factores asociados a la deserción estudiantil
 
@@ -43,3 +43,5 @@ Cada notebook es una actividad autónoma: abre Colab, guarda una copia y ejecuta
 - [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/Proyecto_Integrador-Avance_1.ipynb)
 - [Notebook en GitHub](Proyecto_Integrador-Avance_1.ipynb)
 - [CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
+
+[Apuntes](../apuntes/README.md) · [Recursos complementarios](../Sesiones/README.md) · [Licencia CC BY 4.0](../LICENSE)

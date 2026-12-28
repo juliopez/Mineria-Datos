@@ -1,4 +1,8 @@
-## 1. La minería de datos no trata solo de algoritmos; trata de transformar datos en decisiones.”
+# De los datos a las decisiones
+
+[Volver a recursos complementarios](../README.md) · [Versión web](https://juliopez.github.io/Mineria-Datos/Sesiones/Sesion_1/)
+
+## 1. La minería de datos transforma datos en decisiones
 
 <img src="Imagen_1.png" width="800">
 
@@ -27,7 +31,7 @@
 
 ---
 
-## 5.  Minería de Datos en el presente (2026)
+## 5. Aplicaciones de la minería de datos
 
 
 <img src="Imagen_5.png" width="800">
@@ -48,4 +52,4 @@ Finalmente, el **Machine Learning** utilizaría esos datos históricos para cons
 
 > Aunque todas estas áreas trabajan con datos, cada una cumple un propósito distinto dentro de la toma de decisiones.
 
-**Nota:** *Las imágenes utilizadas en esta presentación fueron construidas con apoyo de herramientas de IA generativa. Su objetivo es apoyar la comprensión visual de los conceptos abordados durante la sesión.*
+**Nota:** *Las imágenes utilizadas en esta presentación fueron construidas con apoyo de herramientas de IA generativa. Su objetivo es apoyar la comprensión visual de los conceptos.*
