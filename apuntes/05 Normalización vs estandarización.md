@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 05. Normalización vs estandarización
+layout: apunte
+title: "05. Normalización vs. estandarización"
+numero: "05"
+titulo: "Minería de Datos – 05. Normalización vs. estandarización"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

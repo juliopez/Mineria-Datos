@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 02. Visualización y tipos de datos
+layout: apunte
+title: "02. Visualización y tipos de datos"
+numero: "02"
+titulo: "Minería de Datos – 02. Visualización y tipos de datos"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

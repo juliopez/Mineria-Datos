@@ -1,11 +1,9 @@
 title: Minería de Datos
-description: Apuntes de clase y recursos para una serie de videos introductorios sobre Minería de Datos
+description: Guía abierta de aprendizaje autónomo en minería de datos
 author: Julio López Núñez
-
+url: https://juliopez.github.io
+baseurl: /Mineria-Datos
 theme: jekyll-theme-cayman
-
 markdown: kramdown
-
 plugins:
   - jekyll-feed
-

@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Diccionario de datos · Clientes retail"
+---
+
+[Inicio]({{ '/' | relative_url }}) / [Datos]({{ '/datasets/' | relative_url }})
+
 # Data Dictionary – Dataset Clientes Retail Omnicanal
 
 ## Descripción general
@@ -61,3 +68,6 @@ Se espera que el estudiante pueda:
 - detectar errores y limitaciones en los datos
 - explorar patrones de consumo
 - proponer segmentaciones útiles para la toma de decisiones comerciales
+
+
+[Volver al catálogo]({{ '/datasets/' | relative_url }})

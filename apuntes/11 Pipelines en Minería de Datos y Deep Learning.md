@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 11. Pipelines en Minería de Datos y Deep Learning
+layout: apunte
+title: "11. Pipelines en Minería de Datos y Deep Learning"
+numero: "11"
+titulo: "Minería de Datos – 11. Pipelines en Minería de Datos y Deep Learning"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

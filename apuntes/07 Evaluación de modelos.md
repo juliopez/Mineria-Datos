@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 05. Evaluación de modelos
+layout: apunte
+title: "07. Evaluación de modelos"
+numero: "07"
+titulo: "Minería de Datos – 07. Evaluación de modelos"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

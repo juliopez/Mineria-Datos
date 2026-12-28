@@ -1,56 +1,29 @@
-# Datasets del curso
+# Catálogo de datos
 
-Este directorio contiene los conjuntos de datos utilizados en las actividades prácticas del curso.
+[Consultar en el portal](https://juliopez.github.io/Mineria-Datos/datasets/)
 
----
+Conjuntos educativos para exploración y limpieza. Se mantienen los CSV originales y sus URL.
 
-## Dataset: Deserción estudiantil
+## Deserción estudiantil
 
-**Descripción:**  
-Dataset con información académica y demográfica de estudiantes, utilizado para analizar factores asociados a la deserción en el primer año.
+**100 registros · 7 variables.** Datos educativos diseñados para estudiar asistencia, rendimiento académico, ingreso y estado final. Pueden contener inconsistencias intencionales. No son registros reales de estudiantes.
 
-## Dataset: Clientes Retail
+- [Descargar CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv)
+- [Diccionario web](data_dictionary_desercion.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_desercion.csv)
+- Prácticas: [Explorar factores asociados a la deserción estudiantil](https://juliopez.github.io/Mineria-Datos/notebooks/#eda-desercion)
 
-**Descripción:**  
-*clientes_retail_omnicanal.csv* es un dataset simulado de clientes de retail omnicanal  
-*data_dictionary_clientes_retail_omnicanal.md / .csv*: documentación de variables y reglas básicas de interpretación
+## Clientes retail omnicanal
 
-## Dataset: Clientes Retail Video
+**154 registros · 10 variables.** Datos simulados de una multitienda omnicanal. Incluyen variables de compra, región, canal, descuentos y devoluciones; contienen problemas de calidad intencionales.
 
-**Descripción:**  
-*clientes_retail_video_limpieza.csv* es un dataset simulado de clientes de retail omnicanal (reducido) para ejercicios de limpieza de datos. 
-*data_dictionary_clientes_retail_omnicanal.md / .csv*: documentación de variables y reglas básicas de interpretación
+- [Descargar CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv)
+- [Diccionario web](data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
+- Prácticas: [Construir un diagnóstico de clientes omnicanal](https://juliopez.github.io/Mineria-Datos/notebooks/#perfil-retail)
 
----
+## Clientes retail · limpieza
 
-## Uso en el curso
+**15 registros · 6 variables.** Versión reducida para practicar limpieza. El diccionario del conjunto completo describe las seis variables presentes: id_cliente, edad, frecuencia_compra, monto_total, canal_preferido y categoria_frecuente. Las cuatro restantes no están en este CSV.
 
-- Actividades prácticas y Proyecto Integrador
-
----
-
-## Consideraciones
-
-- Dataset con fines educativos  
-- Puede contener valores faltantes, duplicados o inconsistencias  
-- Los datos pueden ser simulados o anonimizados  
-- No representa información real de estudiantes  
-
----
-
-## Propósito pedagógico
-
-El dataset está diseñado para que el estudiante pueda:
-
-- Identificar tipos de variables  
-- Detectar problemas de calidad de datos  
-- Explorar relaciones entre variables  
-- Comprender el vínculo entre datos y decisiones  
-
----
-
-## Actualización
-
-Este directorio podrá incorporar nuevos datasets para futuras actividades del curso.
-
----
+- [Descargar CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_video_limpieza.csv)
+- [Diccionario web](data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
+- Prácticas: [Explorar un conjunto de datos de retail](https://juliopez.github.io/Mineria-Datos/notebooks/#eda-retail) · [Limpiar datos de retail y comprobar el resultado](https://juliopez.github.io/Mineria-Datos/notebooks/#limpieza-retail)

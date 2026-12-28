@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 04. Datos faltantes y valores atípicos
+layout: apunte
+title: "04. Datos faltantes y valores atípicos"
+numero: "04"
+titulo: "Minería de Datos – 04. Datos faltantes y valores atípicos"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 04. Métodos de clasificación
+layout: apunte
+title: "06. Métodos de clasificación"
+numero: "06"
+titulo: "Minería de Datos – 06. Métodos de clasificación"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios

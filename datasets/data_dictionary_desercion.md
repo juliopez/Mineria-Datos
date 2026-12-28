@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Diccionario de datos · Deserción estudiantil"
+---
+
+[Inicio]({{ '/' | relative_url }}) / [Datos]({{ '/datasets/' | relative_url }})
+
 # Data Dictionary – Dataset Deserción Estudiantil
 
 ## Descripción general
@@ -57,3 +64,6 @@ Se espera que el estudiante:
 - Proponga interpretaciones basadas en evidencia  
 
 ---
+
+
+[Volver al catálogo]({{ '/datasets/' | relative_url }})

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "eda-desercion",
+    "titulo": "Explorar factores asociados a la deserción estudiantil",
+    "pregunta": "¿Qué patrones de asistencia, rendimiento y estado final aparecen en un conjunto de datos educativo?",
+    "archivo": "actividad_semana2_eda_desercion.ipynb",
+    "dataset": "desercion_estudiantes.csv",
+    "diccionario": "data_dictionary_desercion",
+    "resultado": "Exploración de variables, calidad y patrones de deserción.",
+    "apuntes": [
+      "02",
+      "03"
+    ]
+  },
+  {
+    "id": "eda-retail",
+    "titulo": "Explorar un conjunto de datos de retail",
+    "pregunta": "¿Qué revela una inspección inicial de las compras y sus variables?",
+    "archivo": "notebook_semana2_EDA.ipynb",
+    "dataset": "clientes_retail_video_limpieza.csv",
+    "diccionario": "data_dictionary_clientes_retail_omnicanal",
+    "resultado": "Distribuciones, tipos y primeras relaciones sin modificar los datos.",
+    "apuntes": [
+      "02",
+      "03"
+    ]
+  },
+  {
+    "id": "limpieza-retail",
+    "titulo": "Limpiar datos de retail y comprobar el resultado",
+    "pregunta": "¿Cómo cambian los datos al resolver faltantes, duplicados y categorías inconsistentes?",
+    "archivo": "notebook_semana3_limpieza_datos.ipynb",
+    "dataset": "clientes_retail_video_limpieza.csv",
+    "diccionario": "data_dictionary_clientes_retail_omnicanal",
+    "resultado": "Comparación verificable antes y después de la limpieza.",
+    "apuntes": [
+      "03",
+      "04"
+    ]
+  },
+  {
+    "id": "perfil-retail",
+    "titulo": "Construir un diagnóstico de clientes omnicanal",
+    "pregunta": "¿Qué problemas y patrones conviene detectar antes de analizar un conjunto completo de clientes?",
+    "archivo": "Proyecto_Integrador-Avance_1.ipynb",
+    "dataset": "clientes_retail_omnicanal.csv",
+    "diccionario": "data_dictionary_clientes_retail_omnicanal",
+    "resultado": "Diagnóstico reproducible del conjunto completo y decisiones fundamentadas.",
+    "apuntes": [
+      "01",
+      "02",
+      "03"
+    ]
+  }
+]

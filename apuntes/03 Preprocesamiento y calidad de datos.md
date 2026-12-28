@@ -1,5 +1,8 @@
 ---
-titulo: Minería de Datos – 03. Preprocesamiento y calidad de datos
+layout: apunte
+title: "03. Preprocesamiento y calidad de datos"
+numero: "03"
+titulo: "Minería de Datos – 03. Preprocesamiento y calidad de datos"
 serie: Minería de Datos – Introducción
 playlist: https://www.youtube.com/playlist?list=PLrc3rKEj3Qc9DCowe-5CIWmYlngJLLOw8
 tipo: Apuntes introductorios
