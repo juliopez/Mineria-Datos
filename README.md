@@ -60,7 +60,7 @@ Las prácticas incluyen una pregunta, datos de entrada, código ejecutable y ele
 
 - [Explorar factores asociados a la deserción estudiantil](notebooks/actividad_semana2_eda_desercion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/actividad_semana2_eda_desercion.ipynb)
 - [Explorar un conjunto de datos de retail](notebooks/notebook_semana2_EDA.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana2_EDA.ipynb) · [Ver cápsula práctica](https://youtu.be/iYL_VLrREmc)
-- [Limpiar datos de retail y comprobar el resultado](notebooks/notebook_semana3_limpieza_datos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana3_limpieza_datos.ipynb)
+- [Limpiar datos de retail y comprobar el resultado](notebooks/notebook_semana3_limpieza_datos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana3_limpieza_datos.ipynb) · [Ver cápsula práctica](https://youtu.be/qBpiXix9bbE)
 - [Construir un diagnóstico de clientes omnicanal](notebooks/Proyecto_Integrador-Avance_1.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/Proyecto_Integrador-Avance_1.ipynb)
 
 - [Preparar y transformar datos de clientes retail](notebooks/01_preparacion_transformacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/01_preparacion_transformacion.ipynb)
