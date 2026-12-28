@@ -12,7 +12,7 @@ Antes de trabajar con los datos, consulta los tipos y rangos orientativos del di
 
 - [Descargar CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv)
 - [Diccionario web](data_dictionary_desercion.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_desercion.csv)
-- Prácticas: [Explorar factores asociados a la deserción estudiantil](https://juliopez.github.io/Mineria-Datos/notebooks/#eda-desercion)
+- Prácticas: [Explorar factores asociados a la deserción estudiantil](https://juliopez.github.io/Mineria-Datos/notebooks/#eda-desercion) · [Evaluar e interpretar un clasificador](https://juliopez.github.io/Mineria-Datos/notebooks/#evaluacion-clasificador) · [Descubrir grupos y predecir categorías](https://juliopez.github.io/Mineria-Datos/notebooks/#modelos-descriptivos-predictivos)
 
 ## Clientes retail omnicanal
 
@@ -20,7 +20,7 @@ Antes de trabajar con los datos, consulta los tipos y rangos orientativos del di
 
 - [Descargar CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv)
 - [Diccionario web](data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
-- Prácticas: [Construir un diagnóstico de clientes omnicanal](https://juliopez.github.io/Mineria-Datos/notebooks/#perfil-retail)
+- Prácticas: [Construir un diagnóstico de clientes omnicanal](https://juliopez.github.io/Mineria-Datos/notebooks/#perfil-retail) · [Preparar y transformar datos de clientes retail](https://juliopez.github.io/Mineria-Datos/notebooks/#preparacion-retail)
 
 ## Clientes retail · limpieza
 

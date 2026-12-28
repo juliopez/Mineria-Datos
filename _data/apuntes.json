@@ -5,8 +5,10 @@
     "descripcion": "Descubre qué es la minería de datos y cómo se convierte información en conocimiento.",
     "url": "/apuntes/01%20Introducci%C3%B3n%20y%20motivaci%C3%B3n.html",
     "practicas": [
-      "perfil-retail"
-    ]
+      "perfil-retail",
+      "modelos-descriptivos-predictivos"
+    ],
+    "video": "https://youtu.be/FqCE52Wd1BY"
   },
   {
     "numero": "02",
@@ -17,7 +19,8 @@
       "eda-desercion",
       "eda-retail",
       "perfil-retail"
-    ]
+    ],
+    "video": "https://youtu.be/ZEOHbGhnkgU"
   },
   {
     "numero": "03",
@@ -28,8 +31,10 @@
       "eda-desercion",
       "eda-retail",
       "limpieza-retail",
-      "perfil-retail"
-    ]
+      "perfil-retail",
+      "preparacion-retail"
+    ],
+    "video": "https://youtu.be/WHX1sQ8jDzA"
   },
   {
     "numero": "04",
@@ -38,62 +43,83 @@
     "url": "/apuntes/04%20Datos%20faltantes%20y%20valores%20at%C3%ADpicos.html",
     "practicas": [
       "limpieza-retail"
-    ]
+    ],
+    "video": "https://youtu.be/VFCHnjEqXMU"
   },
   {
     "numero": "05",
     "titulo": "Normalización vs. estandarización",
     "descripcion": "Compara dos estrategias para llevar variables a escalas comparables.",
     "url": "/apuntes/05%20Normalizaci%C3%B3n%20vs%20estandarizaci%C3%B3n.html",
-    "practicas": []
+    "practicas": [
+      "preparacion-retail"
+    ],
+    "video": "https://youtu.be/7Q8-JDI2pJY"
   },
   {
     "numero": "06",
     "titulo": "Métodos de clasificación",
     "descripcion": "Comprende cómo un clasificador aprende reglas y distingue categorías.",
     "url": "/apuntes/06%20M%C3%A9todos%20de%20clasificaci%C3%B3n.html",
-    "practicas": []
+    "practicas": [
+      "modelos-descriptivos-predictivos",
+      "evaluacion-clasificador"
+    ],
+    "video": "https://youtu.be/SbV2hNupmaM"
   },
   {
     "numero": "07",
     "titulo": "Evaluación de modelos",
     "descripcion": "Interpreta el desempeño de un modelo y sus errores.",
     "url": "/apuntes/07%20Evaluaci%C3%B3n%20de%20modelos.html",
-    "practicas": []
+    "practicas": [
+      "modelos-descriptivos-predictivos",
+      "evaluacion-clasificador"
+    ],
+    "video": "https://youtu.be/5M6AtvOXiXU"
   },
   {
     "numero": "08",
     "titulo": "Descenso de gradiente",
     "descripcion": "Explora cómo se optimizan los parámetros de un modelo.",
     "url": "/apuntes/08%20Descenso%20de%20gradiente.html",
-    "practicas": []
+    "practicas": [],
+    "video": "https://youtu.be/VFj-L3LSZAs"
   },
   {
     "numero": "09",
     "titulo": "Redes neuronales: ideas fundamentales",
     "descripcion": "Comprende neuronas, capas, activaciones y retropropagación.",
     "url": "/apuntes/09%20Redes%20neuronales%20ideas%20fundamentales.html",
-    "practicas": []
+    "practicas": [],
+    "video": "https://youtu.be/FVsonufARd4"
   },
   {
     "numero": "10",
     "titulo": "Deep Learning: CNN y Transformers",
     "descripcion": "Distingue representaciones e ideas fundamentales de las CNN y los Transformers.",
     "url": "/apuntes/10%20Deep%20Learning%20CNN%20y%20Transformers.html",
-    "practicas": []
+    "practicas": [],
+    "video": "https://youtu.be/6ig4_tTjHqM"
   },
   {
     "numero": "11",
     "titulo": "Pipelines en Minería de Datos y Deep Learning",
     "descripcion": "Organiza un proceso completo de descubrimiento, transformación y modelamiento.",
     "url": "/apuntes/11%20Pipelines%20en%20Miner%C3%ADa%20de%20Datos%20y%20Deep%20Learning.html",
-    "practicas": []
+    "practicas": [
+      "preparacion-retail",
+      "modelos-descriptivos-predictivos",
+      "evaluacion-clasificador"
+    ],
+    "video": "https://youtu.be/GwvtnVzckn8"
   },
   {
     "numero": "12",
     "titulo": "Arquitecturas de Deep Learning",
     "descripcion": "Reconoce arquitecturas, optimización y regularización de redes profundas.",
     "url": "/apuntes/12%20Arquitecturas%20Deep%20Learning.html",
-    "practicas": []
+    "practicas": [],
+    "video": "https://youtu.be/c-yenwiLBLQ"
   }
 ]

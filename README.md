@@ -22,7 +22,7 @@ Los recursos están organizados para la consulta y el aprendizaje autónomo. Cad
 | Directorio | Contenido |
 | --- | --- |
 | [`apuntes/`](apuntes/) | 12 documentos de fundamentos, clasificación, evaluación, redes neuronales y pipelines. |
-| [`notebooks/`](notebooks/) | 4 prácticas independientes de exploración, diagnóstico y limpieza de datos. |
+| [`notebooks/`](notebooks/) | 7 prácticas independientes de exploración, calidad, preparación, modelamiento y evaluación. |
 | [`datasets/`](datasets/) | 3 conjuntos de datos CSV y sus diccionarios de variables. |
 | [`Sesiones/`](Sesiones/) | Caso introductorio y materiales complementarios disponibles. |
 | [`_data/`](_data/), [`_layouts/`](_layouts/), [`assets/`](assets/) | Datos de navegación, plantillas y recursos visuales del portal. |
@@ -62,6 +62,10 @@ Las prácticas incluyen una pregunta, datos de entrada, código ejecutable y ele
 - [Explorar un conjunto de datos de retail](notebooks/notebook_semana2_EDA.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana2_EDA.ipynb)
 - [Limpiar datos de retail y comprobar el resultado](notebooks/notebook_semana3_limpieza_datos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana3_limpieza_datos.ipynb)
 - [Construir un diagnóstico de clientes omnicanal](notebooks/Proyecto_Integrador-Avance_1.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/Proyecto_Integrador-Avance_1.ipynb)
+
+- [Preparar y transformar datos de clientes retail](notebooks/01_preparacion_transformacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/01_preparacion_transformacion.ipynb)
+- [Descubrir grupos y predecir categorías](notebooks/02_modelos_descriptivos_predictivos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/02_modelos_descriptivos_predictivos.ipynb)
+- [Evaluar e interpretar un clasificador](notebooks/03_evaluacion_interpretacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/03_evaluacion_interpretacion.ipynb)
 
 ## Conjuntos de datos
 

@@ -51,5 +51,48 @@
       "02",
       "03"
     ]
+  },
+  {
+    "id": "preparacion-retail",
+    "titulo": "Preparar y transformar datos de clientes retail",
+    "pregunta": "¿Cómo se preparan variables numéricas y categóricas para un análisis reproducible?",
+    "archivo": "01_preparacion_transformacion.ipynb",
+    "dataset": "clientes_retail_omnicanal.csv",
+    "diccionario": "data_dictionary_clientes_retail_omnicanal",
+    "resultado": "Transformaciones de variables y comparación de escalas, con el ajuste separado de los nuevos datos.",
+    "apuntes": [
+      "03",
+      "05",
+      "11"
+    ]
+  },
+  {
+    "id": "modelos-descriptivos-predictivos",
+    "titulo": "Descubrir grupos y predecir categorías",
+    "pregunta": "¿En qué se diferencian descubrir grupos y predecir una categoría conocida?",
+    "archivo": "02_modelos_descriptivos_predictivos.ipynb",
+    "dataset": "desercion_estudiantes.csv",
+    "diccionario": "data_dictionary_desercion",
+    "resultado": "Segmentación descriptiva por K-means y clasificación supervisada, con una referencia de comparación.",
+    "apuntes": [
+      "01",
+      "06",
+      "07",
+      "11"
+    ]
+  },
+  {
+    "id": "evaluacion-clasificador",
+    "titulo": "Evaluar e interpretar un clasificador",
+    "pregunta": "¿Qué revelan las métricas sobre los aciertos y errores de un clasificador en datos no usados para entrenar?",
+    "archivo": "03_evaluacion_interpretacion.ipynb",
+    "dataset": "desercion_estudiantes.csv",
+    "diccionario": "data_dictionary_desercion",
+    "resultado": "Comparación con una línea base, matriz de confusión y métricas fuera de entrenamiento.",
+    "apuntes": [
+      "06",
+      "07",
+      "11"
+    ]
   }
 ]

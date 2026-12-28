@@ -44,4 +44,34 @@ Cada notebook es una práctica autónoma en Python. Abre Google Colab, guarda un
 - [Notebook en GitHub](Proyecto_Integrador-Avance_1.ipynb)
 - [CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
 
+## Preparar y transformar datos de clientes retail
+
+¿Cómo se preparan variables numéricas y categóricas para un análisis reproducible?
+
+**Resultado:** Transformaciones de variables y comparación de escalas, con el ajuste separado de los nuevos datos.
+
+- [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/01_preparacion_transformacion.ipynb)
+- [Notebook en GitHub](01_preparacion_transformacion.ipynb)
+- [CSV clientes_retail_omnicanal.csv](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
+
+## Descubrir grupos y predecir categorías
+
+¿En qué se diferencian descubrir grupos y predecir una categoría conocida?
+
+**Resultado:** Segmentación descriptiva por K-means y clasificación supervisada, con una referencia de comparación.
+
+- [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/02_modelos_descriptivos_predictivos.ipynb)
+- [Notebook en GitHub](02_modelos_descriptivos_predictivos.ipynb)
+- [CSV desercion_estudiantes.csv](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv) · [Diccionario](../datasets/data_dictionary_desercion.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_desercion.csv)
+
+## Evaluar e interpretar un clasificador
+
+¿Qué revelan las métricas sobre los aciertos y errores de un clasificador en datos no usados para entrenar?
+
+**Resultado:** Comparación con una línea base, matriz de confusión y métricas fuera de entrenamiento.
+
+- [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/03_evaluacion_interpretacion.ipynb)
+- [Notebook en GitHub](03_evaluacion_interpretacion.ipynb)
+- [CSV desercion_estudiantes.csv](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv) · [Diccionario](../datasets/data_dictionary_desercion.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_desercion.csv)
+
 [Apuntes](../apuntes/README.md) · [Recursos complementarios](../Sesiones/README.md) · [Licencia CC BY 4.0](../LICENSE)
