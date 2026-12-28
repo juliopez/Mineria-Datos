@@ -23,7 +23,9 @@
     "apuntes": [
       "02",
       "03"
-    ]
+    ],
+    "video": "https://youtu.be/iYL_VLrREmc",
+    "video_nota": "La cápsula muestra una versión anterior con carga manual del CSV y algunos gráficos adicionales; la práctica actual descarga los datos desde GitHub y excluye id_cliente como medida analítica."
   },
   {
     "id": "limpieza-retail",

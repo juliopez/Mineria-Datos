@@ -22,6 +22,7 @@ Cada notebook es una práctica autónoma en Python. Abre Google Colab, guarda un
 
 - [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana2_EDA.ipynb)
 - [Notebook en GitHub](notebook_semana2_EDA.ipynb)
+- [Cápsula de análisis exploratorio](https://youtu.be/iYL_VLrREmc) · La cápsula muestra una versión anterior con carga manual del CSV y algunos gráficos adicionales; la práctica actual descarga los datos desde GitHub y excluye id_cliente como medida analítica.
 - [CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_video_limpieza.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
 
 ## Limpiar datos de retail y comprobar el resultado
