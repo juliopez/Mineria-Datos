@@ -1,42 +1,18 @@
 # Contribuciones al repositorio
 
-Este repositorio contiene el material docente del curso **Minería de Datos**.
+Minería de Datos es un recurso educativo abierto en español para el aprendizaje autónomo, con apuntes, prácticas reproducibles, conjuntos de datos y materiales complementarios.
 
-El repositorio incluye:
+## Reportar errores o proponer mejoras
 
-- presentaciones de clase
-- guías de trabajo
-- datasets utilizados en el curso
-- recursos complementarios
+Si detectas un error conceptual, un enlace que no funciona o un problema en una práctica, utiliza la sección [Issues](https://github.com/juliopez/Mineria-Datos/issues).
 
----
+Describe el recurso afectado, cómo reproducir el problema y, cuando sea posible, una propuesta de corrección. No incluyas datos personales ni información confidencial.
 
-# Uso del repositorio
+## Reutilización
 
-Los estudiantes pueden utilizar este repositorio para:
+El material se distribuye bajo [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Las contribuciones deben respetar la autoría y la licencia de los recursos incorporados.
 
-- descargar materiales de clase
-- revisar las presentaciones utilizadas en las sesiones
-- consultar documentación del proyecto del curso
-- acceder a datasets utilizados en los ejercicios
-
-Este repositorio funciona principalmente como **repositorio de apoyo al curso**, por lo que la mayor parte del contenido es publicado por el profesor.
-
----
-
-# Reporte de errores
-
-Si encuentras errores en:
-
-- datasets
-- material de clase
-- documentos
-
-puedes reportarlos utilizando la sección **Issues** del repositorio.
-
----
-
-# Autor
+## Autor
 
 Julio López Núñez  
 Ingeniero en Computación e Informática  

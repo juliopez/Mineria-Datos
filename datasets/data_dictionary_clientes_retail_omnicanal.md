@@ -46,7 +46,7 @@ Estas situaciones forman parte del diseño pedagógico del recurso y permiten de
 
 ---
 
-## Uso en el curso
+## Usos sugeridos
 
 Este dataset puede ser utilizado para:
 
@@ -61,7 +61,7 @@ Este dataset puede ser utilizado para:
 
 ## Propósito pedagógico
 
-Se espera que el estudiante pueda:
+El recurso permite:
 
 - comprender el problema de negocio asociado al comportamiento de compra
 - identificar variables relevantes para el análisis

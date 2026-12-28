@@ -27,7 +27,9 @@
 
 ## 4. Entornos de trabajo
 
-<img src="Imagen_4.png" width="800">
+La ilustración presenta distintas herramientas disponibles para analizar datos. Las prácticas del repositorio se desarrollan en Python y pueden ejecutarse en Google Colab o Jupyter; las demás herramientas son alternativas, no requisitos.
+
+<img src="Imagen_4.png" width="800" alt="Herramientas para el análisis de datos: Python, Google Colab, Excel, Power BI, RapidMiner, Orange y Jupyter">
 
 ---
 

@@ -10,8 +10,8 @@ nivel: Introductorio
 ---
 ### I. La Importancia de la Visualización
 
-*   **Ventajas de la Visualización:** Se demostró que la forma visual permite retener y comprender mucha más información, como tendencias de subidas y bajadas, en comparación con mirar solo números, incluso dándoles más tiempo.
-*   **Estadísticas vs. Visualización:** Se presentó un ejemplo de cuatro conjuntos de datos (A, B, C, D) que comparten las **mismas estadísticas de primer orden** (misma media de X y Y, misma correlación, misma línea de regresión), pero visualmente son sorprendentemente diferentes (desarrollo lineal, desarrollo lineal más sesgado, curva cuadrática).
+*   **Ventajas de la Visualización:** La representación visual facilita la percepción y comprensión de patrones, como tendencias de aumentos y disminuciones, que pueden pasar inadvertidos al observar únicamente una tabla numérica.
+*   **Estadísticas vs. Visualización:** Un ejemplo clásico es el de cuatro conjuntos de datos (A, B, C, D) que comparten las **mismas estadísticas de primer orden** (misma media de X y Y, misma correlación, misma línea de regresión), pero visualmente son sorprendentemente diferentes (desarrollo lineal, desarrollo lineal más sesgado, curva cuadrática).
 *   **Poder de la Visualización:** La visualización permite juzgar inmediatamente las diferencias entre conjuntos de datos que son estadísticamente idénticos. Esto es crucial porque la estadística por sí sola no siempre ayuda a distinguir conjuntos de datos, especialmente si son datos artificiales diseñados para tener las mismas estadísticas pero formas muy diferentes (circular, aleatoria, etc.).
 
 ### II. El Proceso de Ciencia de Datos y Minería

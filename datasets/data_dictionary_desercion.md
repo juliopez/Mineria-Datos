@@ -43,25 +43,25 @@ Estas características son intencionales para fines pedagógicos.
 
 ---
 
-## Uso en el curso
+## Usos sugeridos
 
-Este dataset se utiliza por primera vez en:
+El conjunto de datos permite trabajar de manera independiente en:
 
-- Semana 2: Análisis exploratorio de datos (EDA)
+- Análisis exploratorio de datos (EDA)
 - Identificación de variables
 - Detección de problemas de calidad de datos
 - Interpretación de resultados en contexto de deserción
 
 ---
 
-## Enfoque analítico esperado
+## Objetivos del análisis
 
-Se espera que el estudiante:
+El recurso permite:
 
-- Relacione variables con el problema de deserción  
-- Identifique variables relevantes  
-- Detecte problemas de calidad  
-- Proponga interpretaciones basadas en evidencia  
+- Relacionar variables con el problema de deserción  
+- Identificar variables relevantes  
+- Detectar problemas de calidad  
+- Proponer interpretaciones basadas en evidencia  
 
 ---
 
