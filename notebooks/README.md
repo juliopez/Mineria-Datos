@@ -54,6 +54,7 @@ Cada notebook es una práctica autónoma en Python. Abre Google Colab, guarda un
 
 - [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/01_preparacion_transformacion.ipynb)
 - [Notebook en GitHub](01_preparacion_transformacion.ipynb)
+- [Cápsula de preparación y transformación de datos](https://youtu.be/z6PZ_zzaAMA)
 - [CSV clientes_retail_omnicanal.csv](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/clientes_retail_omnicanal.csv) · [Diccionario](../datasets/data_dictionary_clientes_retail_omnicanal.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_clientes_retail_omnicanal.csv)
 
 ## Descubrir grupos y predecir categorías

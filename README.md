@@ -63,7 +63,7 @@ Las prácticas incluyen una pregunta, datos de entrada, código ejecutable y ele
 - [Limpiar datos de retail y comprobar el resultado](notebooks/notebook_semana3_limpieza_datos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/notebook_semana3_limpieza_datos.ipynb) · [Ver cápsula práctica](https://youtu.be/qBpiXix9bbE)
 - [Construir un diagnóstico de clientes omnicanal](notebooks/Proyecto_Integrador-Avance_1.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/Proyecto_Integrador-Avance_1.ipynb)
 
-- [Preparar y transformar datos de clientes retail](notebooks/01_preparacion_transformacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/01_preparacion_transformacion.ipynb)
+- [Preparar y transformar datos de clientes retail](notebooks/01_preparacion_transformacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/01_preparacion_transformacion.ipynb) · [Ver cápsula práctica](https://youtu.be/z6PZ_zzaAMA)
 - [Descubrir grupos y predecir categorías](notebooks/02_modelos_descriptivos_predictivos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/02_modelos_descriptivos_predictivos.ipynb)
 - [Evaluar e interpretar un clasificador](notebooks/03_evaluacion_interpretacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/03_evaluacion_interpretacion.ipynb)
 
