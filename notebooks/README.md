@@ -65,6 +65,7 @@ Cada notebook es una práctica autónoma en Python. Abre Google Colab, guarda un
 
 - [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/02_modelos_descriptivos_predictivos.ipynb)
 - [Notebook en GitHub](02_modelos_descriptivos_predictivos.ipynb)
+- [Cápsula de modelos descriptivos y predictivos](https://youtu.be/6J5WgGd5IJM)
 - [CSV desercion_estudiantes.csv](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv) · [Diccionario](../datasets/data_dictionary_desercion.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_desercion.csv)
 
 ## Evaluar e interpretar un clasificador
