@@ -65,7 +65,7 @@ Las prácticas incluyen una pregunta, datos de entrada, código ejecutable y ele
 
 - [Preparar y transformar datos de clientes retail](notebooks/01_preparacion_transformacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/01_preparacion_transformacion.ipynb) · [Ver cápsula práctica](https://youtu.be/z6PZ_zzaAMA)
 - [Descubrir grupos y predecir categorías](notebooks/02_modelos_descriptivos_predictivos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/02_modelos_descriptivos_predictivos.ipynb) · [Ver cápsula práctica](https://youtu.be/6J5WgGd5IJM)
-- [Evaluar e interpretar un clasificador](notebooks/03_evaluacion_interpretacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/03_evaluacion_interpretacion.ipynb)
+- [Evaluar e interpretar un clasificador](notebooks/03_evaluacion_interpretacion.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/03_evaluacion_interpretacion.ipynb) · [Ver cápsula práctica](https://youtu.be/fpyOYWA__Ms)
 
 ## Conjuntos de datos
 

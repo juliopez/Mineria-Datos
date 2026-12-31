@@ -76,6 +76,7 @@ Cada notebook es una práctica autónoma en Python. Abre Google Colab, guarda un
 
 - [Abrir en Google Colab](https://colab.research.google.com/github/juliopez/Mineria-Datos/blob/main/notebooks/03_evaluacion_interpretacion.ipynb)
 - [Notebook en GitHub](03_evaluacion_interpretacion.ipynb)
+- [Cápsula de evaluación e interpretación de modelos](https://youtu.be/fpyOYWA__Ms)
 - [CSV desercion_estudiantes.csv](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/desercion_estudiantes.csv) · [Diccionario](../datasets/data_dictionary_desercion.md) · [Diccionario CSV](https://raw.githubusercontent.com/juliopez/Mineria-Datos/refs/heads/main/datasets/data_dictionary_desercion.csv)
 
 [Apuntes](../apuntes/README.md) · [Recursos complementarios](../Sesiones/README.md) · [Licencia CC BY 4.0](../LICENSE)
